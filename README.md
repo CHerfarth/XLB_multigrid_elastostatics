@@ -37,7 +37,7 @@ export PYTHONPATH=$PWD:$PYTHONPATH
 Each folder in `numerical_experiments/` holds one study and has its own README that explains how to run it and what to adjust. In most folders you start the shell script from inside the folder. Results are written to that folder, and `clean.sh` removes them.
 
 | Folder | Experiment | 
-|---|---|---|
+|---|---|
 | `convergence_epsilon_standard/` | Convergence of standard LB as the grid is refined |
 | `LUPs_test/` | Performance in lattice updates per second |
 | `error_modes/` | Smoothing and two-grid behaviour (local mode analysis) |
